@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#0B3D38" />
   <title>Monishaa Driving School | மோனிஷா ஓட்டுநர் பயிற்சி பள்ளி — Saravanampatti, Coimbatore</title>
-  <meta name="description" content="5.0★ Rated Women-Owned Driving School in Saravanampatti, Coimbatore. Car (LMV), Scooty (MCWOG), Bike (MCWG), Female Instructors, Weekend Batches & RTO Licence." />
-  <meta property="og:title" content="Monishaa Driving School — 5.0★ Courses, Fees & Weekend Batches" />
+  <meta name="description" content="Women-Owned Driving School in Saravanampatti, Coimbatore. Car (LMV), Scooty (MCWOG), Bike (MCWG), Female Instructors, Weekend Batches & RTO Licence." />
+  <meta property="og:title" content="Monishaa Driving School — Courses, Fees & Weekend Batches" />
   <meta property="og:description" content="Safe & friendly driving classes for ladies, students & beginners in Saravanampatti, Coimbatore. Dedicated female instructors & weekend batches." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="" id="ogImgMeta" />
@@ -126,7 +126,7 @@
   <!-- Hidden off-screen bin for high-res QR poster generation -->
   <div id="qrHiddenBin" class="fixed -left-[9999px] -top-[9999px] w-[560px] h-[560px]" aria-hidden="true"></div>
 
-  <!-- Full-Width Responsive App Shell (Edge-to-edge on mobile/landscape/tablet, framed on large desktop) -->
+  <!-- Full-Width Responsive App Shell -->
   <div class="app-canvas w-full max-w-6xl mx-auto min-h-screen xl:min-h-[calc(100vh-2rem)] xl:my-4 xl:rounded-[32px] xl:shadow-2xl xl:border xl:border-slate-300/75 relative flex flex-col">
 
     <!-- Clean Single-Row Sticky Navigation Bar -->
@@ -151,13 +151,13 @@
     </header>
 
     <!-- Main Scrollable Content -->
-    <main id="app" class="flex-1 px-4 sm:px-6 lg:px-8 pt-3.5 sm:pt-5 lg:pt-6 pb-28 sm:pb-24 space-y-5 sm:space-y-6 lg:space-y-8">
+    <main id="app" class="flex-1 px-4 sm:px-6 lg:px-8 pt-4 sm:pt-5 lg:pt-6 pb-28 sm:pb-24 space-y-5 sm:space-y-6 lg:space-y-7">
       <div class="skel h-60"></div>
       <div class="skel h-16"></div>
       <div class="skel h-32"></div>
     </main>
 
-    <!-- Smart Floating Bottom Inquiry Bar (Full-width on portrait mobile, compact bottom-right dock on landscape/desktop) -->
+    <!-- Smart Floating Bottom Inquiry Bar -->
     <div id="dock" class="fixed bottom-0 left-0 right-0 z-40 max-w-6xl mx-auto px-3.5 sm:px-6 lg:px-8 pb-3 sm:pb-4 pt-2 pointer-events-none flex justify-center md:justify-end">
       <div class="pointer-events-auto w-full md:w-auto md:min-w-[330px] md:max-w-md bg-pine-950/95 backdrop-blur-xl border border-white/10 rounded-2xl px-3.5 sm:px-4 py-2.5 shadow-[0_14px_34px_rgba(4,28,25,0.34)] flex items-center justify-between gap-3">
         <div id="dockText" class="min-w-0 leading-tight">
@@ -286,7 +286,7 @@
 
       <!-- Authenticated Management Tabs -->
       <div id="admPanel" class="hidden">
-        <!-- Security Alert Banner (Shown if default password or recovery Gmail is still unset) -->
+        <!-- Security Alert Banner -->
         <div id="secAlertBanner" class="hidden mb-3.5 bg-amber-50 border border-amber-300 rounded-2xl p-3 flex items-center justify-between gap-2.5">
           <div class="text-[11.5px] font-semibold text-amber-900 leading-snug" id="secAlertText"></div>
           <button type="button" onclick="switchAdmTab('sec')" class="flex-shrink-0 bg-amber-600 hover:bg-amber-700 text-white text-[11px] font-bold px-2.5 py-1.5 rounded-lg whitespace-nowrap">Fix Now</button>
@@ -663,15 +663,15 @@
 
   <script>
     /* =========================================================================
-       MONISHAA DRIVING SCHOOL — RESPONSIVE PRODUCTION APP (v4.5)
+       MONISHAA DRIVING SCHOOL — RESPONSIVE PRODUCTION APP (v4.6)
     ========================================================================= */
 
     const API_URL = String(window.LIVE_API_URL || '').trim();
     const IS_CLOUD = /^https:\/\/script\.google\.com\/macros\/s\/.+\/exec$/i.test(API_URL);
 
-    const STORE_KEY = IS_CLOUD ? 'mds_cloud_cache_v45' : 'mds_local_preview_v45';
-    const LANG_STORE_KEY = 'mds_lang_v45';
-    const TOKEN_KEY = 'mds_adm_tok_v45';
+    const STORE_KEY = IS_CLOUD ? 'mds_cloud_cache_v46' : 'mds_local_preview_v46';
+    const LANG_STORE_KEY = 'mds_lang_v46';
+    const TOKEN_KEY = 'mds_adm_tok_v46';
     const DEFAULT_SHARE_URL = 'https://kalzinno.github.io/monishaa-driving/';
 
     function getLiveShareUrl() {
@@ -1029,6 +1029,7 @@
       en: {
         langBtn: 'தமிழ்',
         open: 'Open Now', closed: 'Closed Now', holiday: 'Holiday Today',
+        womenOwned: 'Women-Owned',
         call: 'Call', maps: 'Directions', share: 'Share',
         secServices: 'Courses & Fees',
         secHint: 'Tap + Select to estimate total & send on WhatsApp',
@@ -1044,12 +1045,12 @@
         bookSlot: 'Book',
         b1t: 'Morning Batch', b2t: 'Afternoon Batch', b3t: 'Evening Batch', b4t: 'Weekend Special',
         slots: { Morning: 'Morning', Afternoon: 'Afternoon', Evening: 'Evening', Weekend: 'Weekend (Sat/Sun)', Flexible: 'Flexible' },
-        whyTitle: function (n) { return `Why ${n}+ Learners Rate Us 5.0★`; },
+        whyTitle: 'Why Learners Choose Us',
         w1t: 'Women-Owned & Female Instructors', w1s: 'Safe, patient & friendly coaching tailored for ladies, students & beginners',
         w2t: 'Weekend & Online Theory Classes', w2s: 'Sat/Sun batches for IT & office staff plus classroom & online theory prep',
         w3t: 'Basics to Peak-Hour Confidence', w3s: 'Step-by-step practice covering slope control, parking & city traffic',
-        revTitle: 'Student Reviews', revSub: 'Verified 5.0★ Google ratings',
-        seeAllRev: function (n) { return `Read All ${n}+ Google Reviews ↗`; },
+        revTitle: 'Student Reviews', revSub: 'Verified Google reviews',
+        seeAllRev: 'Read All Google Reviews ↗',
         locTitle: 'Visit Monishaa Driving School',
         locPerks: 'Free Parking Outside • UPI, Card & Cash Accepted',
         dockQ: 'Have questions?', dockA: 'Chat on WhatsApp',
@@ -1065,6 +1066,7 @@
       ta: {
         langBtn: 'English',
         open: 'திறந்துள்ளது', closed: 'மூடப்பட்டுள்ளது', holiday: 'இன்று விடுமுறை',
+        womenOwned: 'பெண்கள் நடத்தும் நிறுவனம்',
         call: 'அழைக்க', maps: 'வழி', share: 'பகிர்',
         secServices: 'பயிற்சிகள் & கட்டணம்',
         secHint: 'தேர்வு செய்து மொத்த கட்டணம் & WhatsApp அனுப்பலாம்',
@@ -1080,12 +1082,12 @@
         bookSlot: 'தேர்வு',
         b1t: 'காலை வகுப்பு', b2t: 'மதிய வகுப்பு', b3t: 'மாலை வகுப்பு', b4t: 'வார இறுதி சிறப்பு',
         slots: { Morning: 'காலை', Afternoon: 'மதியம்', Evening: 'மாலை', Weekend: 'வார இறுதி (சனி/ஞாயிறு)', Flexible: 'எப்போதும்' },
-        whyTitle: function (n) { return `${n}+ மாணவர்களின் 5.0★ நம்பிக்கை`; },
+        whyTitle: 'ஏன் எங்களைத் தேர்ந்தெடுக்கிறார்கள்',
         w1t: 'பெண்கள் நடத்தும் நிறுவனம் & பெண் பயிற்சியாளர்கள்', w1s: 'பெண்கள், மாணவர்கள் & புதியவர்களுக்கு பொறுமையான, பாதுகாப்பான பயிற்சி',
         w2t: 'வார இறுதி & ஆன்லைன் தியரி வகுப்புகள்', w2s: 'பணிபுரிவோருக்கு சனி/ஞாயிறு வகுப்புகள் & ஆன்லைன் தியரி பயிற்சி',
         w3t: 'அடிப்படை முதல் நெரிசல் சாலை நம்பிக்கை வரை', w3s: 'மேடு கட்டுப்பாடு, பார்க்கிங் மற்றும் நகர போக்குவரத்து முழு பயிற்சி',
-        revTitle: 'மாணவர் கருத்துக்கள்', revSub: 'சரிபார்க்கப்பட்ட 5.0★ Google ரிவ்யூக்கள்',
-        seeAllRev: function (n) { return `அனைத்து ${n}+ Google ரிவ்யூக்களையும் காண்க ↗`; },
+        revTitle: 'மாணவர் கருத்துக்கள்', revSub: 'சரிபார்க்கப்பட்ட Google ரிவ்யூக்கள்',
+        seeAllRev: 'அனைத்து Google ரிவ்யூக்களையும் காண்க ↗',
         locTitle: 'நேரில் அணுக',
         locPerks: 'இலவச பார்க்கிங் • UPI, கார்டு & ரொக்கம் ஏற்கப்படும்',
         dockQ: 'சந்தேகம் உள்ளதா?', dockA: 'நேரடி WhatsApp',
@@ -1124,6 +1126,13 @@
     function scrollToReviews() {
       const sec = el('reviewsSection');
       if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function scrollReviewsBy(dir) {
+      const track = el('revTrack');
+      if (!track) return;
+      const step = Math.max(260, Math.round(track.clientWidth * 0.85));
+      track.scrollBy({ left: dir * step, behavior: 'smooth' });
     }
 
     function inquireWithSlot(slotName) {
@@ -1214,34 +1223,32 @@
         }
       ].filter(function (sl) { return sl.time.length > 0; });
 
+      // Top Grid: Balanced Hero (Left) + Flexible Batch Slots (Right)
       let html = `
-        <!-- Responsive Top Grid: Hero + Notice on Left (7 cols), Batch Slots on Right (5 cols) -->
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 lg:gap-6 items-start">
-          <div class="${slotsList.length ? 'md:col-span-7' : 'md:col-span-12'} space-y-4">
-            <section class="hero-surface text-white rounded-[26px] p-4 sm:p-5 lg:p-6 shadow-[0_18px_40px_-14px_rgba(7,43,39,0.44)] relative overflow-hidden">
-              <svg class="absolute -right-8 -top-8 w-44 h-44 text-white/[0.06] pointer-events-none" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6">
-                <circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="10"/><path d="M12 46h28M60 46h28M50 60v30"/>
-              </svg>
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 lg:gap-6 items-stretch">
+          <section class="${slotsList.length ? 'md:col-span-7' : 'md:col-span-12'} hero-surface text-white rounded-[26px] p-4 sm:p-5 lg:p-6 shadow-[0_18px_40px_-14px_rgba(7,43,39,0.44)] relative overflow-hidden flex flex-col justify-between">
+            <svg class="absolute -right-8 -top-8 w-44 h-44 text-white/[0.06] pointer-events-none" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6">
+              <circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="10"/><path d="M12 46h28M60 46h28M50 60v30"/>
+            </svg>
 
-              <div class="flex items-center justify-between gap-2 mb-4 relative z-10">
+            <div class="relative z-10">
+              <div class="flex items-center justify-between gap-2 mb-4">
                 <span class="inline-flex items-center gap-1.5 text-[11px] font-bold bg-white/15 border border-white/15 px-2.5 py-1 rounded-full whitespace-nowrap">
                   <span class="w-2 h-2 rounded-full flex-shrink-0 ${liveState.isOpen ? 'bg-emerald-400 live-dot' : 'bg-rose-400'}"></span>
                   ${statusLabel}
                 </span>
-                <button type="button" onclick="scrollToReviews()" class="inline-flex items-center gap-1 text-[11.5px] font-extrabold bg-gold-400 hover:bg-yellow-300 active:scale-95 text-pine-950 px-2.5 py-1 rounded-full shadow-sm whitespace-nowrap transition">
-                  <svg class="w-3 h-3 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 00-1.176 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.063 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
-                  <span class="font-display">${esc(ratingText)}</span>
-                  <span class="font-semibold opacity-80">(${esc(revCount)}+)</span>
-                </button>
+                <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold bg-white/10 border border-white/15 text-teal-50 px-2.5 py-1 rounded-full whitespace-nowrap">
+                  ${t.womenOwned}
+                </span>
               </div>
 
-              <div class="relative z-10">
-                <h1 class="font-display text-[22px] sm:text-[26px] font-extrabold tracking-tight leading-snug">${esc(name)}</h1>
-                <p class="text-[13.5px] sm:text-[14.5px] font-semibold text-teal-100/90 mt-1">${esc(subName)}</p>
-                <p class="text-[12.5px] sm:text-[13px] text-teal-100/80 mt-2.5 leading-relaxed">${esc(tagline)}</p>
-              </div>
+              <h1 class="font-display text-[22px] sm:text-[26px] font-extrabold tracking-tight leading-snug">${esc(name)}</h1>
+              <p class="text-[13.5px] sm:text-[14.5px] font-semibold text-teal-100/90 mt-1">${esc(subName)}</p>
+              <p class="text-[12.5px] sm:text-[13px] text-teal-100/80 mt-2.5 leading-relaxed">${esc(tagline)}</p>
+            </div>
 
-              <div class="mt-4 pt-3.5 border-t border-white/15 space-y-1.5 text-[12px] text-teal-50/90 relative z-10">
+            <div class="relative z-10 mt-4">
+              <div class="pt-3.5 border-t border-white/15 space-y-1.5 text-[12px] text-teal-50/90">
                 <div class="flex items-center gap-2">
                   <svg class="w-3.5 h-3.5 text-gold-400 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 7v5l3 2"/></svg>
                   <span>${esc(timings)}</span>
@@ -1252,7 +1259,7 @@
                 </div>
               </div>
 
-              <div class="grid grid-cols-3 gap-2.5 mt-4 relative z-10">
+              <div class="grid grid-cols-3 gap-2.5 mt-4">
                 <button type="button" onclick="openCallSheet()" class="bg-white hover:bg-pine-50 active:scale-95 text-pine-950 py-2.5 px-2 rounded-2xl flex flex-col items-center justify-center gap-1.5 shadow-sm transition">
                   <span class="w-8 h-8 rounded-full bg-pine-50 text-pine-700 flex items-center justify-center">
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -1272,80 +1279,81 @@
                   <span class="text-[11.5px] font-bold leading-none whitespace-nowrap">${t.share}</span>
                 </button>
               </div>
-            </section>
+            </div>
+          </section>
       `;
 
-      if (showNotice) {
+      if (slotsList.length) {
         html += `
-            <div class="bg-gradient-to-r from-gold-50 to-[#fff9db] border border-gold-200 rounded-2xl px-4 py-3.5 flex items-start gap-3 shadow-sm">
-              <div class="w-7 h-7 rounded-xl bg-gold-400/25 text-gold-900 flex items-center justify-center flex-shrink-0 mt-0.5">
-                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a6 6 0 00-6 6v3.586l-.707.707A1 1 0 004 14h12a1 1 0 00.707-1.707L16 11.586V8a6 6 0 00-6-6zm0 16a2 2 0 01-2-2h4a2 2 0 01-2 2z"/></svg>
-              </div>
-              <p class="text-[12.5px] font-semibold text-gold-900 leading-relaxed">${esc(notice)}</p>
+          <section class="md:col-span-5 flex flex-col">
+            <div class="mb-3">
+              <h2 class="font-display text-[17.5px] font-extrabold text-pine-950 tracking-tight leading-snug">${t.batchTitle}</h2>
+              <p class="text-[12px] font-medium text-slate-500 mt-0.5">${t.batchSub}</p>
             </div>
+            <div class="flex-1 bg-white border border-slate-200/90 rounded-2xl divide-y divide-slate-100 shadow-sm overflow-hidden flex flex-col justify-center">
+              ${slotsList.map(function (sl) {
+                return `
+                  <button type="button" onclick="inquireWithSlot('${sl.key}')" class="w-full flex-1 px-4 py-3.5 flex items-center justify-between gap-3 ${sl.rowHover} transition text-left">
+                    <div class="flex items-center gap-3.5 min-w-0 flex-1">
+                      <span class="w-10 h-10 rounded-xl border flex items-center justify-center flex-shrink-0 ${sl.icoCls}">${sl.ico}</span>
+                      <div class="min-w-0">
+                        <div class="text-[13.5px] font-extrabold text-slate-900 leading-snug">${sl.title}</div>
+                        <div class="font-display text-[12px] font-semibold mt-0.5 ${sl.timeCls}">${esc(sl.time)}</div>
+                      </div>
+                    </div>
+                    <span class="flex-shrink-0 inline-flex items-center gap-1 border text-[11px] font-bold px-2.5 py-1.5 rounded-lg whitespace-nowrap ${sl.btnCls}">
+                      <span>${t.bookSlot}</span>
+                      <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/></svg>
+                    </span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </section>
         `;
       }
 
       html += `</div>`;
 
-      if (slotsList.length) {
+      // Full-Width Announcement Strip (Keeps Hero & Batch Slots Evenly Balanced)
+      if (showNotice) {
         html += `
-          <div class="md:col-span-5">
-            <section class="space-y-3">
-              <div>
-                <h2 class="font-display text-[17.5px] font-extrabold text-pine-950 tracking-tight leading-snug">${t.batchTitle}</h2>
-                <p class="text-[12px] font-medium text-slate-500 mt-0.5">${t.batchSub}</p>
-              </div>
-              <div class="bg-white border border-slate-200/90 rounded-2xl divide-y divide-slate-100 shadow-sm overflow-hidden">
-                ${slotsList.map(function (sl) {
-                  return `
-                    <button type="button" onclick="inquireWithSlot('${sl.key}')" class="w-full px-4 py-3.5 flex items-center justify-between gap-3 ${sl.rowHover} transition text-left">
-                      <div class="flex items-center gap-3.5 min-w-0 flex-1">
-                        <span class="w-10 h-10 rounded-xl border flex items-center justify-center flex-shrink-0 ${sl.icoCls}">${sl.ico}</span>
-                        <div class="min-w-0">
-                          <div class="text-[13.5px] font-extrabold text-slate-900 leading-snug">${sl.title}</div>
-                          <div class="font-display text-[12px] font-semibold mt-0.5 ${sl.timeCls}">${esc(sl.time)}</div>
-                        </div>
-                      </div>
-                      <span class="flex-shrink-0 inline-flex items-center gap-1 border text-[11px] font-bold px-2.5 py-1.5 rounded-lg whitespace-nowrap ${sl.btnCls}">
-                        <span>${t.bookSlot}</span>
-                        <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/></svg>
-                      </span>
-                    </button>
-                  `;
-                }).join('')}
-              </div>
-            </section>
+          <div class="bg-gradient-to-r from-gold-50 to-[#fff9db] border border-gold-200 rounded-2xl px-4 py-3.5 flex items-center gap-3 shadow-sm">
+            <div class="w-7 h-7 rounded-xl bg-gold-400/25 text-gold-900 flex items-center justify-center flex-shrink-0">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a6 6 0 00-6 6v3.586l-.707.707A1 1 0 004 14h12a1 1 0 00.707-1.707L16 11.586V8a6 6 0 00-6-6zm0 16a2 2 0 01-2-2h4a2 2 0 01-2 2z"/></svg>
+            </div>
+            <p class="text-[12.5px] font-semibold text-gold-900 leading-relaxed">${esc(notice)}</p>
           </div>
         `;
       }
 
-      html += `</div>`;
-
-      // Courses & Fees Section (Adaptive 1 -> 2 -> 3 Column Grid)
+      // Courses & Fees Section — Unified Toolbar (Tabs Left + Search Right) + Clean 1->2->3 Grid
       html += `
         <section class="space-y-3.5">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
-            <div>
-              <h2 class="font-display text-[18px] sm:text-[20px] font-extrabold text-pine-950 tracking-tight">${t.secServices}</h2>
-              <p class="text-[12px] font-medium text-slate-500 mt-0.5">${t.secHint}</p>
+          <div>
+            <h2 class="font-display text-[18px] sm:text-[20px] font-extrabold text-pine-950 tracking-tight">${t.secServices}</h2>
+            <p class="text-[12px] font-medium text-slate-500 mt-0.5">${t.secHint}</p>
+          </div>
+
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+            <div class="grid grid-cols-4 gap-1 bg-slate-200/75 p-1 rounded-2xl w-full md:w-auto md:min-w-[380px]">
+              <button type="button" onclick="switchTab('courses')" class="py-2.5 px-2 rounded-xl text-[11px] sm:text-[12px] font-bold transition whitespace-nowrap ${TAB==='courses' ? 'bg-white text-pine-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">${t.courses}</button>
+              <button type="button" onclick="switchTab('rto')" class="py-2.5 px-2 rounded-xl text-[11px] sm:text-[12px] font-bold transition whitespace-nowrap ${TAB==='rto' ? 'bg-white text-pine-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">${t.rto}</button>
+              <button type="button" onclick="switchTab('extra')" class="py-2.5 px-2 rounded-xl text-[11px] sm:text-[12px] font-bold transition whitespace-nowrap ${TAB==='extra' ? 'bg-white text-pine-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">${t.extra}</button>
+              <button type="button" onclick="switchTab('faq')" class="py-2.5 px-2 rounded-xl text-[11px] sm:text-[12px] font-bold transition whitespace-nowrap ${TAB==='faq' ? 'bg-white text-pine-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">${t.faq}</button>
             </div>
-            <div class="grid grid-cols-4 gap-1 bg-slate-200/75 p-1 rounded-2xl w-full sm:w-auto sm:min-w-[340px]">
-              <button type="button" onclick="switchTab('courses')" class="py-2.5 px-2 rounded-xl text-[11px] font-bold transition whitespace-nowrap ${TAB==='courses' ? 'bg-white text-pine-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">${t.courses}</button>
-              <button type="button" onclick="switchTab('rto')" class="py-2.5 px-2 rounded-xl text-[11px] font-bold transition whitespace-nowrap ${TAB==='rto' ? 'bg-white text-pine-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">${t.rto}</button>
-              <button type="button" onclick="switchTab('extra')" class="py-2.5 px-2 rounded-xl text-[11px] font-bold transition whitespace-nowrap ${TAB==='extra' ? 'bg-white text-pine-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">${t.extra}</button>
-              <button type="button" onclick="switchTab('faq')" class="py-2.5 px-2 rounded-xl text-[11px] font-bold transition whitespace-nowrap ${TAB==='faq' ? 'bg-white text-pine-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">${t.faq}</button>
-            </div>
+            ${TAB !== 'faq' ? `
+              <div class="relative w-full md:w-80">
+                <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" d="m20 20-3.5-3.5"/></svg>
+                <input id="qInput" value="${esc(prevSearch)}" oninput="renderServiceList()" placeholder="${t.search}" class="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-white border border-slate-200/90 text-[13px] text-slate-800 placeholder:text-slate-400 shadow-sm focus:outline-none focus:ring-2 focus:ring-pine-600/20 focus:border-pine-600" />
+              </div>
+            ` : ''}
           </div>
       `;
 
       if (TAB !== 'faq') {
         html += `
-          <div class="relative max-w-md">
-            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" d="m20 20-3.5-3.5"/></svg>
-            <input id="qInput" value="${esc(prevSearch)}" oninput="renderServiceList()" placeholder="${t.search}" class="w-full pl-10 pr-4 py-3 rounded-2xl bg-white border border-slate-200/90 text-[13px] text-slate-800 placeholder:text-slate-400 shadow-sm focus:outline-none focus:ring-2 focus:ring-pine-600/20 focus:border-pine-600" />
-          </div>
-          <div id="svcList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4"></div>
+          <div id="svcList" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4"></div>
           <p class="text-[11px] text-slate-400 px-1">${t.feeNote}</p>
         `;
       } else {
@@ -1387,12 +1395,12 @@
 
       html += `</section>`;
 
-      // Trust Highlights + Reviews Side-by-Side on Wider Screens
+      // Trust Highlights + Reviews Side-by-Side
       const revs = DB.reviews.filter(function (r) { return r.active; });
       html += `
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6 items-start">
           <section class="space-y-3">
-            <h2 class="font-display text-[17.5px] font-extrabold text-pine-950 tracking-tight">${t.whyTitle(esc(revCount))}</h2>
+            <h2 class="font-display text-[17.5px] font-extrabold text-pine-950 tracking-tight">${t.whyTitle}</h2>
             <div class="bg-white border border-slate-200/90 rounded-2xl divide-y divide-slate-100 shadow-sm">
               <div class="p-4 flex items-start gap-3.5">
                 <div class="w-10 h-10 rounded-xl bg-pine-50 text-pine-700 border border-pine-100 flex items-center justify-center flex-shrink-0">
@@ -1428,23 +1436,31 @@
       if (revs.length) {
         html += `
           <section id="reviewsSection" class="space-y-3 scroll-mt-16">
-            <div class="flex items-center justify-between gap-3">
+            <div class="flex items-center justify-between gap-2">
               <div class="min-w-0">
                 <h2 class="font-display text-[17.5px] font-extrabold text-pine-950 tracking-tight leading-tight">${t.revTitle}</h2>
                 <p class="text-[11.5px] font-medium text-slate-500 mt-0.5">${t.revSub}</p>
               </div>
-              <div class="flex-shrink-0 inline-flex items-center gap-1.5 bg-white border border-gold-200 px-3 py-1.5 rounded-full shadow-sm whitespace-nowrap">
-                <svg class="w-3.5 h-3.5 text-amber-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 00-1.176 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.063 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
-                <span class="font-display text-[13px] font-extrabold text-pine-950 leading-none">${esc(ratingText)}</span>
-                <span class="text-[11px] font-semibold text-slate-400 leading-none">/ 5</span>
+              <div class="flex items-center gap-1.5 flex-shrink-0">
+                <div class="inline-flex items-center gap-1 bg-white border border-gold-200 px-2.5 py-1.5 rounded-full shadow-sm whitespace-nowrap">
+                  <svg class="w-3.5 h-3.5 text-amber-400 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.368 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.368-2.448a1 1 0 00-1.176 0l-3.368 2.448c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.063 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+                  <span class="font-display text-[12.5px] font-extrabold text-pine-950 leading-none">${esc(ratingText)}</span>
+                  <span class="text-[10.5px] font-semibold text-slate-400 leading-none">/ 5</span>
+                </div>
+                <button type="button" onclick="scrollReviewsBy(-1)" aria-label="Previous review" class="w-7 h-7 rounded-full bg-white hover:bg-pine-50 border border-slate-200 text-pine-900 flex items-center justify-center shadow-sm active:scale-95 transition">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m15 18-6-6 6-6"/></svg>
+                </button>
+                <button type="button" onclick="scrollReviewsBy(1)" aria-label="Next review" class="w-7 h-7 rounded-full bg-white hover:bg-pine-50 border border-slate-200 text-pine-900 flex items-center justify-center shadow-sm active:scale-95 transition">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/></svg>
+                </button>
               </div>
             </div>
 
-            <div class="flex gap-3 overflow-x-auto pb-1.5 no-scrollbar snap-x snap-mandatory">
+            <div id="revTrack" class="flex gap-3 overflow-x-auto pb-1.5 no-scrollbar snap-x snap-mandatory scroll-smooth">
               ${revs.map(function (r) {
                 const initial = (r.author || 'S').trim().charAt(0).toUpperCase();
                 return `
-                  <article class="flex-shrink-0 w-[84%] sm:w-[70%] md:w-[88%] snap-start bg-white border border-slate-200/90 rounded-2xl p-4 shadow-sm flex flex-col justify-between">
+                  <article class="flex-shrink-0 w-[86%] sm:w-[74%] md:w-[92%] snap-start bg-white border border-slate-200/90 rounded-2xl p-4 shadow-sm flex flex-col justify-between">
                     <div>
                       <div class="flex items-center gap-0.5 mb-2.5">${renderStarRow(r.rating)}</div>
                       <p class="text-[13px] text-slate-700 leading-relaxed">"${esc(r.text)}"</p>
@@ -1462,7 +1478,7 @@
             </div>
 
             <a href="${mapsLink}" target="_blank" rel="noopener" class="block text-center bg-white hover:bg-pine-50 border border-slate-200/90 text-pine-900 text-xs font-bold py-3 rounded-2xl shadow-sm transition">
-              ${t.seeAllRev(esc(revCount))}
+              ${t.seeAllRev}
             </a>
           </section>
         `;
@@ -2395,9 +2411,8 @@
         ctx.fillStyle = '#ffffff';
         ctx.fillRect(0, 0, 1080, 1350);
 
-        // Top Emerald Header
         ctx.fillStyle = '#072b27';
-        ctx.fillRect(0, 0, 1080, 325);
+        ctx.fillRect(0, 0, 1080, 355);
 
         ctx.fillStyle = '#facc15';
         ctx.fillRect(490, 44, 100, 100);
@@ -2411,36 +2426,24 @@
         ctx.fillText(s.name_en || 'Monishaa Driving School', 540, 214);
         ctx.font = '600 32px "Noto Sans Tamil", Arial';
         ctx.fillText(s.name_ta || 'மோனிஷா ஓட்டுநர் பயிற்சி பள்ளி', 540, 268);
+        ctx.fillStyle = '#99f6e4';
+        ctx.font = '600 24px "Plus Jakarta Sans", Arial';
+        ctx.fillText('Car  •  Scooty  •  Bike  •  Licence Services', 540, 318);
 
-        // Gold Rating Trust Pill (fills gap cleanly above QR)
-        ctx.fillStyle = '#fef9c3';
-        if (ctx.roundRect) {
-          ctx.beginPath();
-          ctx.roundRect(260, 362, 560, 62, 31);
-          ctx.fill();
-        } else {
-          ctx.fillRect(260, 362, 560, 62);
-        }
-        ctx.fillStyle = '#713f12';
-        ctx.font = 'bold 28px Arial';
-        ctx.fillText(`★ ${formatRating(s.rating || '5.0')}  •  ${s.reviews_count || '204'}+ Google Reviews`, 540, 403);
-
-        // QR Frame & High-Res QR
         ctx.strokeStyle = '#cbd5e1';
         ctx.lineWidth = 4;
-        ctx.strokeRect(240, 465, 600, 600);
-        ctx.drawImage(qrSrc, 260, 485, 560, 560);
+        ctx.strokeRect(240, 425, 600, 600);
+        ctx.drawImage(qrSrc, 260, 445, 560, 560);
 
-        // Footer CTA
         ctx.fillStyle = '#041c19';
         ctx.font = 'bold 38px "Outfit", Arial';
-        ctx.fillText('Scan for Live Fees, Courses & Batches', 540, 1148);
+        ctx.fillText('Scan for Live Fees, Courses & Batches', 540, 1118);
         ctx.fillStyle = '#334155';
         ctx.font = '600 26px "Noto Sans Tamil", Arial';
-        ctx.fillText('கட்டணம், பயிற்சிகள் & நேர விவரங்களுக்கு ஸ்கேன் செய்யவும்', 540, 1202);
+        ctx.fillText('கட்டணம், பயிற்சிகள் & நேர விவரங்களுக்கு ஸ்கேன் செய்யவும்', 540, 1176);
         ctx.fillStyle = '#0d534c';
         ctx.font = 'bold 25px Arial';
-        ctx.fillText(url.replace(/^https?:\/\//, ''), 540, 1280);
+        ctx.fillText(url.replace(/^https?:\/\//, ''), 540, 1265);
       }, 150);
     }
 
